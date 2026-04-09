@@ -1,0 +1,6 @@
+Algorithm | Path Found                                  | Cost/Steps   | Nodes Expanded
+-----------------------------------------------------------------
+DFS   | ['A', 'B', 'D', 'C', 'F', 'G', 'H']             | 6 steps      | 8
+BFS   | ['A', 'B', 'E', 'G', 'H']                       | 4 steps      | 8
+UCS   | ['A', 'D', 'E', 'G', 'H']                       | 7 mins       | 8
+A*    | ['A', 'D', 'E', 'G', 'H']                       | 7 mins       | 6
